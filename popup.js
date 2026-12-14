@@ -1,6 +1,6 @@
 const DEFAULT_CONFIG = {
   branchSelector: 'a[href*="odoo-dev"]',
-  pullRequestBodySelector: '.js-command-palette-pull-body',
+  pullRequestBodySelector: '[id^="pullrequest-"] .comment-body',
 };
 
 const branchInput = document.getElementById("branchSelector");
